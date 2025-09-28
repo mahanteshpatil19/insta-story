@@ -1,0 +1,23 @@
+[
+  {
+    "id": 1,
+    "type": "image",
+    "url": "/assets/stories1.jpg",
+    "user": "user1",
+    "profile": "/assets/user1.jpg"
+  },
+  {
+    "id": 2,
+    "type": "image",
+    "url": "/assets/stories2.jpg",
+    "user": "user2",
+    "profile": "/assets/user2.jpg"
+  },
+  {
+    "id": 3,
+    "type": "video",
+    "url": "/assets/stories3.mp4",
+    "user": "user3",
+    "profile": "/assets/user3.jpg"
+  }
+]
